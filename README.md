@@ -1,10 +1,10 @@
-<div align="center">
+<div align="left">
   <h1>EoL Notice</h1>
   <p><b>PancakeStore is officially EoL (End-of-Life) as of 8/22/2026.</b></p>
   <p>Apple has implemented server-side changes to the iTunes API that's used in PancakeStore, as well as other popular tools such as <a href="https://github.com/majd/ipatool/">ipatool</a>, which primarily include <b>SEP-based device attestation.</b> What this means, in short, is that PancakeStore <b>will not work ever again</b> unless someone figures out an alternative route for downgrading apps, or successfully re-implements the attestation logic (both of which are very difficult).</p>
-  <p>In the event that this occurs, or a new method for downgrading apps is discovered and made, we will update PancakeStore.<br>Until then, <b>consider the project EoL.</b></p>
-  <p>Thank you all for all of your support of this tool, and we apologize that things have to halt like this.</p>
-  <p>❤️</p>
+  <p>Until then, <b>consider the project EoL.</b></p>
+  
+  <p><b>Update 12/18/2026:</b><br>We have been aware that an upstream fix from ipatool has been available, amongst various other tools with working authentication. However, we are yet to see a new authentication strategy implemented without adding a number of additional dependencies to the project or thousands of lines of code written entirely by AI. Additionally, license conflicts from MuffinStoreJailed make bringing in third-party work very complicated, and PancakeStore likely conflicts as is.<br>We have no plans to continue or update PancakeStore without a full rewrite of the project, which we also currently have no plans to do. In the meantime, you may seek out a slopped-up fork to shove your account details into instead at your own risk.</p>
 </div>
 
 <div align="center">
